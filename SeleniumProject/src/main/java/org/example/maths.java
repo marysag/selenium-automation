@@ -1,0 +1,26 @@
+package org.example;
+
+public class maths {
+
+    public static int addNumbers(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        int result = addNumbers(5, 3);
+        System.out.println("Result: " + result);
+
+
+        System.out.println();
+    }
+
+
+
+
+
+
+
+
+
+
+}
